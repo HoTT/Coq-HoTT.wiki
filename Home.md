@@ -1,4 +1,4 @@
-Welcome to the Wiki for the HoTT/Coq-HoTT library!
+Welcome to the Wiki for the Coq-HoTT library!
 
 Important and helpful information for anyone using or contributing to the library can be found in the [STYLE.md file in the repository](https://github.com/HoTT/Coq-HoTT/blob/master/STYLE.md).
 
